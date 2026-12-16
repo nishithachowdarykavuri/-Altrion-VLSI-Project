@@ -1,8 +1,10 @@
 Week 2 – Clock Domain Crossing (CDC) Building Blocks
 
-"Verilog" (https://img.shields.io/badge/Language-Verilog-blue)
-"Platform" (https://img.shields.io/badge/Platform-EDA%20Playground-orange)
-"Project" (https://img.shields.io/badge/Project-CDC%20Building%20Blocks-green)
+![Verilog](https://img.shields.io/badge/Language-Verilog-blue)
+![EDA Playground](https://img.shields.io/badge/Platform-EDA%20Playground-orange)
+![CDC Building Blocks](https://img.shields.io/badge/Project-CDC%20Building%20Blocks-green)
+
+
 
 1. Project Overview
 
