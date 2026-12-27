@@ -1,0 +1,18 @@
+# Read design files
+read_verilog design.sv
+
+# Set async_fifo as the top module (ignores testbench)
+hierarchy -check -top async_fifo
+
+# High-level synthesis steps
+proc; opt; fsm; opt; memory; opt
+
+# Map to internal cell library
+techmap; opt
+
+# Save synthesis stats to file and print in Log
+tee -o synth_stats.txt stat
+
+
+# Save synthesized netlist
+write_verilog -noattr synth_netlist.v

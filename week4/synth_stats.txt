@@ -1,0 +1,103 @@
+
+11. Printing statistics.
+
+=== $paramod$96ebe22336453745eaf2d8e8fcb2272e629bfa13\fifomem ===
+
+   Number of wires:                 85
+   Number of wire bits:            332
+   Number of public wires:          23
+   Number of public wire bits:     155
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                306
+     $_AND_                         41
+     $_DFFE_PP_                    128
+     $_MUX_                        132
+     $_NOT_                          5
+
+=== $paramod\rptr_empty\ADDRSIZE=s32'00000000000000000000000000000100 ===
+
+   Number of wires:                 19
+   Number of wire bits:             59
+   Number of public wires:          11
+   Number of public wire bits:      34
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 36
+     $_AND_                          6
+     $_DFF_PN0_                      9
+     $_DFF_PN1_                      1
+     $_NOT_                          2
+     $_OR_                           4
+     $_XOR_                         14
+
+=== $paramod\sync_2ff\ADDRSIZE=s32'00000000000000000000000000000100 ===
+
+   Number of wires:                  5
+   Number of wire bits:             17
+   Number of public wires:           5
+   Number of public wire bits:      17
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 10
+     $_DFF_PN0_                     10
+
+=== $paramod\wptr_full\ADDRSIZE=s32'00000000000000000000000000000100 ===
+
+   Number of wires:                 20
+   Number of wire bits:             61
+   Number of public wires:          11
+   Number of public wire bits:      34
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 38
+     $_AND_                          6
+     $_DFF_PN0_                     10
+     $_NOT_                          4
+     $_OR_                           4
+     $_XOR_                         14
+
+=== async_fifo ===
+
+   Number of wires:                 16
+   Number of wire bits:             52
+   Number of public wires:          16
+   Number of public wire bits:      52
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  5
+     $paramod$96ebe22336453745eaf2d8e8fcb2272e629bfa13\fifomem      1
+     $paramod\rptr_empty\ADDRSIZE=s32'00000000000000000000000000000100      1
+     $paramod\sync_2ff\ADDRSIZE=s32'00000000000000000000000000000100      2
+     $paramod\wptr_full\ADDRSIZE=s32'00000000000000000000000000000100      1
+
+=== design hierarchy ===
+
+   async_fifo                        1
+     $paramod$96ebe22336453745eaf2d8e8fcb2272e629bfa13\fifomem      1
+     $paramod\rptr_empty\ADDRSIZE=s32'00000000000000000000000000000100      1
+     $paramod\sync_2ff\ADDRSIZE=s32'00000000000000000000000000000100      2
+     $paramod\wptr_full\ADDRSIZE=s32'00000000000000000000000000000100      1
+
+   Number of wires:                150
+   Number of wire bits:            538
+   Number of public wires:          71
+   Number of public wire bits:     309
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                400
+     $_AND_                         53
+     $_DFFE_PP_                    128
+     $_DFF_PN0_                     39
+     $_DFF_PN1_                      1
+     $_MUX_                        132
+     $_NOT_                         11
+     $_OR_                           8
+     $_XOR_                         28
+

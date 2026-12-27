@@ -1,0 +1,22 @@
+[2026-12-26 17:03:25 UTC] iverilog '-Wall' '-g2012' design.sv testbench.sv  && unbuffer vvp a.out  
+VCD info: dumpfile dump.vcd opened for output.
+--- Starting Phase: Fast-Write / Slow-Read (w_per=10.0ns, r_per=25.0ns, cycles=1000) ---
+--- Starting Phase: Slow-Write / Fast-Read (w_per=25.0ns, r_per=10.0ns, cycles=1000) ---
+--- Starting Phase: Heavy Simultaneous R/W (w_per=12.0ns, r_per=12.0ns, cycles=1500) ---
+
+========================================
+      WEEK 4 VERIFICATION SUMMARY       
+========================================
+Total Writes       : 2780
+Total Reads        : 2780
+Scoreboard Left    : 0
+Full Hits          : 2212
+Empty Hits         : 2214
+Simultaneous R/W   : 1668
+Errors             : 0
+----------------------------------------
+STATUS: PASS (ALL CORNER CASES HIT)
+========================================
+
+testbench.sv:154: $finish called at 86695500 (1ps)
+Done
